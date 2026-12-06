@@ -383,7 +383,7 @@ I communicate plainly, challenge requirements that do not serve the business, an
 
 <!--STATS:START-->
 <img src="https://img.shields.io/badge/Total%20Contributions-4%2C732%2B-F2A25C?style=for-the-badge&labelColor=0D121D&logo=github&logoColor=white" alt="Total Contributions" />
-<img src="https://img.shields.io/badge/Last%2012%20Months-3%2C585-D98A42?style=for-the-badge&labelColor=0D121D&logo=githubactions&logoColor=white" alt="Last 12 Months" />
+<img src="https://img.shields.io/badge/Last%2012%20Months-3%2C583-D98A42?style=for-the-badge&labelColor=0D121D&logo=githubactions&logoColor=white" alt="Last 12 Months" />
 <img src="https://img.shields.io/badge/Longest%20Streak-15%20days-B8702F?style=for-the-badge&labelColor=0D121D&logo=fireship&logoColor=white" alt="Longest Streak" />
 <img src="https://img.shields.io/badge/Active%20Days-374-8F5A28?style=for-the-badge&labelColor=0D121D&logo=gitbook&logoColor=white" alt="Active Days" />
 <br/>
@@ -398,7 +398,7 @@ I communicate plainly, challenge requirements that do not serve the business, an
 
 <br/><br/>
 
-<img width="92%" src="https://raw.githubusercontent.com/muhammadsohaibkhann/muhammadsohaibkhann/main/assets/contributions.svg?v=20261205" alt="Contributions this year" />
+<img width="92%" src="https://raw.githubusercontent.com/muhammadsohaibkhann/muhammadsohaibkhann/main/assets/contributions.svg?v=20261206" alt="Contributions this year" />
 
 <img width="98%" src="https://raw.githubusercontent.com/muhammadsohaibkhann/muhammadsohaibkhann/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
 
